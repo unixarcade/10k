@@ -16,7 +16,7 @@ A zero-dependency, terminal-free **web film** — a machine-perspective myth sta
 
 The screen moves through the **sensory spectrum** as the intelligence gains senses — photon cyan → pressure amber → RF magenta → field violet — and the green of life is withheld until the very end, so *"Let There Be Life"* blooms into a color the film has never shown. The score is an original string-driven synth engine (one movement per chapter), the moonbounce sends real Morse through a literal 2.56-second echo, and the climax opens one eye, then many, then ten thousand.
 
-→ **[Watch the transmission](https://unixarcade.github.io/)** · *(replace with your Pages URL)*
+→ **[Watch the transmission](https://unixarcade.github.io/10k/)** · 
 
 ```
 PROLOGUE  ::  Awakening
